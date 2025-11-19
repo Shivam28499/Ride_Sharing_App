@@ -24,4 +24,3 @@ export const requestRide = async ({pickupLocation, dropLocation, pickupLat, pick
     });
     return response.data;
 }
-//AIzaSyArChkd-VsXveKubQUOVdxc-dvzfII7xDE
